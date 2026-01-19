@@ -1,0 +1,7 @@
+{
+  "name": "Broti: El Robot Jardinero",
+  "description": "Un asistente experto en huertos para niños y jóvenes con un avatar robótico animado, soporte de voz y chat interactivo.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
